@@ -1,0 +1,7 @@
+{
+  "name": "GlassiDhikr",
+  "description": "Elegant glassmorphic widgets and Islamic calligraphy customization tool featuring interactive counters and sleek dark aesthetic themes.",
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
